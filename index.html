@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela de Tipos · Pokémon</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="bg"></div>
+    <div class="type-chart">
+        <h2>
+            <span><img src="Pikachufofo.webp" class="pika"></span>
+            TABELA DE EFETIVIDADE · POKÉMON
+            <span><img src="Pikachufofo.webp" class="pika"></span>
+        </h2>
+        <!-- legenda rápida -->
+        <div class="legenda">
+            <div class="legenda-item"><span class="bolinha verde">2</span> super efetivo</div>
+            <div class="legenda-item"><span class="bolinha vermelha">½</span> não muito efetivo</div>
+            <div class="legenda-item"><span class="bolinha preta">0</span> imune</div>
+            <div class="legenda-item"><span class="bolinha branca">–</span> neutro</div>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="corner-cell">ATACANTE ▼ <br> <small>DEFENSOR ▶</small></th>
+                        <th>Normal</th>
+                        <th>Planta</th>
+                        <th>Fogo</th>
+                        <th>Água</th>
+                        <th>Elétrico</th>
+                        <th>Voador</th>
+                        <th>Gelo</th>
+                        <th>Pedra</th>
+                        <th>Terrestre</th>
+                        <th>Aço</th>
+                        <th>Lutador</th>
+                        <th>Sombrio</th>
+                        <th>Psíquico</th>
+                        <th>Venenoso</th>
+                        <th>Inseto</th>
+                        <th>Fada</th>
+                        <th>Fantasma</th>
+                        <th>Dragão</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- LINHA: NORMAL -->
+                    <tr>
+                        <td>Normal</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="imune">0</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- PLANTA -->
+                    <tr>
+                        <td>Planta</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td>
+                    </tr>
+                    <!-- FOGO -->
+                    <tr>
+                        <td>Fogo</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td>
+                    </tr>
+                    <!-- ÁGUA -->
+                    <tr>
+                        <td>Água</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td>
+                    </tr>
+                    <!-- ELÉTRICO -->
+                    <tr>
+                        <td>Elétrico</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="fraco">½</td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="imune">0</td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td>
+                    </tr>
+                    <!-- VOADOR -->
+                    <tr>
+                        <td>Voador</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="fraco">½</td> <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td>
+                    </tr>
+                    <!-- GELO -->
+                    <tr>
+                        <td>Gelo</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="efetivo">2</td>
+                    </tr>
+                    <!-- PEDRA -->
+                    <tr>
+                        <td>Pedra</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="fraco">½</td> <td class="fraco">½</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td>
+                    </tr>
+                    <!-- TERRESTRE -->
+                    <tr>
+                        <td>Terrestre</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="neutro"></td>
+                        <td class="efetivo">2</td> <td class="imune">0</td> <td class="fraco">½</td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td>
+                    </tr>
+                    <!-- AÇO -->
+                    <tr>
+                        <td>Aço</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="fraco">½</td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="imune">0</td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="neutro"></td>
+                    </tr>
+                    <!-- LUTADOR -->
+                    <tr>
+                        <td>Lutador</td>
+                        <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="fraco">½</td> <td class="fraco">½</td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="imune">0</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- SOMBRIO -->
+                    <tr>
+                        <td>Sombrio</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="efetivo">2</td> <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td>
+                        <td class="efetivo">2</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- PSÍQUICO -->
+                    <tr>
+                        <td>Psíquico</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="imune">0</td>
+                        <td class="fraco">½</td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td>
+                    </tr>
+                    <!-- VENENOSO -->
+                    <tr>
+                        <td>Venenoso</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td>
+                        <td class="fraco">½</td> <td class="imune">0</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="efetivo">2</td>
+                        <td class="fraco">½</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- INSETO -->
+                    <tr>
+                        <td>Inseto</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="fraco">½</td> <td class="efetivo">2</td>
+                        <td class="efetivo">2</td> <td class="fraco">½</td> <td class="neutro"></td> <td class="fraco">½</td>
+                        <td class="fraco">½</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- FADA -->
+                    <tr>
+                        <td>Fada</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="efetivo">2</td> <td class="efetivo">2</td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="efetivo">2</td>
+                    </tr>
+                    <!-- FANTASMA -->
+                    <tr>
+                        <td>Fantasma</td>
+                        <td class="imune">0</td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="efetivo">2</td> <td class="fraco">½</td>
+                        <td class="efetivo">2</td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="efetivo">2</td> <td class="neutro"></td>
+                    </tr>
+                    <!-- DRAGÃO -->
+                    <tr>
+                        <td>Dragão</td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="fraco">½</td> <td class="neutro"></td> <td class="neutro"></td>
+                        <td class="neutro"></td> <td class="neutro"></td> <td class="neutro"></td> <td class="fraco">½</td>
+                        <td class="neutro"></td> <td class="efetivo">2</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="style.js"></script>
+</body>
+</html>
